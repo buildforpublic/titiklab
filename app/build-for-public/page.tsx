@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import CaseStudyCard from "@/components/CaseStudyCard";
 
 const PAGE_URL = "https://www.titiklab.org/build-for-public";
 const DESCRIPTION =
@@ -35,13 +36,13 @@ const h2Class = "mt-10 text-xl font-700 text-[var(--color-ink)]";
 const pClass = "mt-3 text-[var(--color-ink-soft)]";
 
 const projects = [
-  { href: "https://www.pocketofpink.com", name: "Pocket of Pink", en: "youth-led feminist non-profit in Malaysia", ms: "organisasi bukan untung feminis yang diterajui belia di Malaysia" },
-  { href: "https://www.jomjelas.com", name: "Jom Jelas", en: "GE16 youth manifesto campaign", ms: "kempen manifesto belia PRU16" },
-  { href: "https://www.voice-nglish.com", name: "VOICE English Initiative", en: "English-learning nonprofit community in Indonesia", ms: "komuniti bukan untung pembelajaran bahasa Inggeris di Indonesia" },
-  { href: "https://www.titiklab.org", name: "TitikLab", self: true, en: "preserving Bajau Tagunggu' kulintangan music, with Sulimbag Jawtee", ms: "memelihara muzik kulintangan Tagunggu' Bajau, bersama Sulimbag Jawtee" },
-  { href: "https://www.openngo.my", name: "Open NGO Directory", en: "open directory and API of Malaysian NGOs and volunteer roles", ms: "direktori dan API terbuka NGO Malaysia serta peranan sukarelawan" },
-  { href: "https://www.clublist.my", name: "Clublist", en: "directory of Malaysian communities and clubs", ms: "direktori komuniti dan kelab di Malaysia" },
-  { href: "https://bookshelf.buildforpublic.com", name: "Bookshelf", en: "turns your reading library into a shareable poster", ms: "menukarkan perpustakaan bacaan anda menjadi poster yang boleh dikongsi" },
+  { href: "https://www.pocketofpink.com", name: "Pocket of Pink", cs: "https://www.mfrashad.com/projects/pocketofpink", en: "youth-led feminist non-profit in Malaysia", ms: "organisasi bukan untung feminis yang diterajui belia di Malaysia" },
+  { href: "https://www.jomjelas.com", name: "Jom Jelas", cs: "https://www.mfrashad.com/projects/jomjelas", en: "GE16 youth manifesto campaign", ms: "kempen manifesto belia PRU16" },
+  { href: "https://www.voice-nglish.com", name: "VOICE English Initiative", cs: "https://www.mfrashad.com/projects/voicenglish", en: "English-learning nonprofit community in Indonesia", ms: "komuniti bukan untung pembelajaran bahasa Inggeris di Indonesia" },
+  { href: "https://www.titiklab.org", name: "TitikLab", cs: "https://www.mfrashad.com/projects/titiklab", self: true, en: "preserving Bajau Tagunggu' kulintangan music, with Sulimbag Jawtee", ms: "memelihara muzik kulintangan Tagunggu' Bajau, bersama Sulimbag Jawtee" },
+  { href: "https://www.openngo.my", name: "Open NGO Directory", cs: "https://www.mfrashad.com/projects/openngo", en: "open directory and API of Malaysian NGOs and volunteer roles", ms: "direktori dan API terbuka NGO Malaysia serta peranan sukarelawan" },
+  { href: "https://www.clublist.my", name: "Clublist", cs: "https://www.mfrashad.com/projects/clublist", en: "directory of Malaysian communities and clubs", ms: "direktori komuniti dan kelab di Malaysia" },
+  { href: "https://bookshelf.buildforpublic.com", name: "Bookshelf", cs: "https://www.mfrashad.com/projects/bookshelf", en: "turns your reading library into a shareable poster", ms: "menukarkan perpustakaan bacaan anda menjadi poster yang boleh dikongsi" },
 ];
 
 export default function BuildForPublicPage() {
@@ -102,6 +103,15 @@ export default function BuildForPublicPage() {
         </span>
       </p>
 
+      <CaseStudyCard
+        url="https://www.mfrashad.com/projects/buildforpublic"
+        image="https://www.mfrashad.com/case-studies/buildforpublic/thumb.webp"
+        titleEn="Building a volunteer team that ships free websites for NGOs"
+        titleMs="Membina pasukan sukarelawan yang menyiapkan laman web percuma untuk NGO"
+        taglineEn="A digital-volunteering movement where builders make free, open-source websites for NGOs in a day, then hand them over so the staff can keep them running with AI."
+        taglineMs="Gerakan sukarelawan digital di mana pembina menghasilkan laman web sumber terbuka percuma untuk NGO dalam sehari, kemudian menyerahkannya supaya kakitangan dapat menguruskannya dengan AI."
+      />
+
       <h2 className={h2Class}><span className="lang-en">Why it matters</span><span className="lang-ms">Mengapa ia penting</span></h2>
       <p className={pClass}>
         <span className="lang-en">
@@ -148,6 +158,11 @@ export default function BuildForPublicPage() {
             {" — "}
             <span className="lang-en">{p.en}</span>
             <span className="lang-ms">{p.ms}</span>
+            {" · "}
+            <a href={p.cs} className={linkClass}>
+              <span className="lang-en">case study</span>
+              <span className="lang-ms">kajian kes</span>
+            </a>
           </li>
         ))}
       </ul>

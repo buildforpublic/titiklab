@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import CaseStudyCard from "@/components/CaseStudyCard";
 
 const PAGE_URL = "https://www.titiklab.org/people/rashad";
 const DESCRIPTION =
@@ -15,6 +16,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   url: PAGE_URL,
+  relatedLink: ["https://www.mfrashad.com/projects/titiklab", "https://www.mfrashad.com/projects"],
   mainEntity: {
     "@type": "Person",
     "@id": "https://www.mfrashad.com/#person",
@@ -63,6 +65,15 @@ export default function RashadPage() {
           TitikLab dibina secara terbuka oleh komuniti sukarelawan Build for Public, yang diasaskan oleh Rashad.
         </span>
       </p>
+
+      <CaseStudyCard
+        url="https://www.mfrashad.com/projects/titiklab"
+        image="https://www.mfrashad.com/case-studies/titiklab/thumb.webp"
+        titleEn="Setting up a Bajau music site its founder could keep building herself"
+        titleMs="Menyediakan laman muzik Bajau yang boleh terus dibangunkan sendiri oleh pengasasnya"
+        taglineEn="A bilingual learning site for Tagunggu', the Bajau kulintangan music of Semporna, Sabah. I scaffolded it at the first Build for Public meetup, then its founder built it out."
+        taglineMs="Laman pembelajaran dwibahasa untuk Tagunggu', muzik kulintangan Bajau di Semporna, Sabah. Saya membina rangka asasnya pada pertemuan pertama Build for Public, kemudian pengasasnya membangunkannya lagi."
+      />
 
       <p className="mt-4 text-[var(--color-ink-soft)]">
         <span className="lang-en">
