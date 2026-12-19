@@ -7,7 +7,7 @@ import { getJson, getMarkdown, type Instrument } from "@/lib/content";
 export const metadata: Metadata = pageMeta({
   title: "Instruments of a Tagunggu' Ensemble",
   description:
-    "The musical instruments used in a Tagunggu' ensemble: kulintangan, agung, gandang and more.",
+    "The musical instruments used in a Tagunggu' ensemble: kulintangan, agung and tambul.",
   path: "/instruments",
 });
 
