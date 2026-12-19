@@ -56,10 +56,10 @@ export default function RashadPage() {
 
       <p className="mt-6 text-[var(--color-ink-soft)]">
         <span className="lang-en">
-          TitikLab is built in public by the Build for Public volunteer community, which Rashad founded.
+          TitikLab is built in public by the <a href="/build-for-public" className={linkClass}>Build for Public</a> volunteer community, which Rashad founded.
         </span>
         <span className="lang-ms">
-          TitikLab dibina secara terbuka oleh komuniti sukarelawan Build for Public, yang diasaskan oleh Rashad.
+          TitikLab dibina secara terbuka oleh komuniti sukarelawan <a href="/build-for-public" className={linkClass}>Build for Public</a>, yang diasaskan oleh Rashad.
         </span>
       </p>
 

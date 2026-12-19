@@ -23,5 +23,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.3,
   };
 
-  return [...staticPages, ...titikPages, profilePage];
+  const bfpPage = {
+    url: "https://www.titiklab.org/build-for-public",
+    changeFrequency: "yearly" as const,
+    priority: 0.3,
+  };
+
+  return [...staticPages, ...titikPages, profilePage, bfpPage];
 }
