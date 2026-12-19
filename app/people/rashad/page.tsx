@@ -68,14 +68,6 @@ export default function RashadPage() {
         </span>
       </p>
 
-      <CaseStudyCard
-        url="https://www.mfrashad.com/projects/titiklab"
-        image="https://www.mfrashad.com/case-studies/titiklab/thumb.webp"
-        titleEn="Setting up a Bajau music site its founder could keep building herself"
-        titleMs="Menyediakan laman muzik Bajau yang boleh terus dibangunkan sendiri oleh pengasasnya"
-        taglineEn="A bilingual learning site for Tagunggu', the Bajau kulintangan music of Semporna, Sabah. I scaffolded it at the first Build for Public meetup, then its founder built it out."
-        taglineMs="Laman pembelajaran dwibahasa untuk Tagunggu', muzik kulintangan Bajau di Semporna, Sabah. Saya membina rangka asasnya pada pertemuan pertama Build for Public, kemudian pengasasnya membangunkannya lagi."
-      />
 
       <p className="mt-4 text-[var(--color-ink-soft)]">
         <span className="lang-en">
@@ -114,6 +106,19 @@ export default function RashadPage() {
         <li><a href="https://github.com/mfrashad" className={linkClass}>GitHub</a></li>
         <li><a href="https://instagram.com/rashadventure" className={linkClass}>Instagram</a></li>
       </ul>
+      <p className="mt-6 text-[var(--color-ink-soft)]">
+        <span className="lang-en">Read more about how this site was built in this case study.</span>
+        <span className="lang-ms">Baca lebih lanjut tentang cara laman ini dibina dalam kajian kes ini.</span>
+      </p>
+      <CaseStudyCard
+        url="https://www.mfrashad.com/projects/titiklab"
+        image="https://www.mfrashad.com/case-studies/titiklab/thumb.webp"
+        titleEn="Setting up a Bajau music site its founder could keep building herself"
+        titleMs="Menyediakan laman muzik Bajau yang boleh terus dibangunkan sendiri oleh pengasasnya"
+        taglineEn="A bilingual learning site for Tagunggu', the Bajau kulintangan music of Semporna, Sabah. I scaffolded it at the first Build for Public meetup, then its founder built it out."
+        taglineMs="Laman pembelajaran dwibahasa untuk Tagunggu', muzik kulintangan Bajau di Semporna, Sabah. Saya membina rangka asasnya pada pertemuan pertama Build for Public, kemudian pengasasnya membangunkannya lagi."
+      className="mt-3"
+      />
     </section>
     </div>
   );

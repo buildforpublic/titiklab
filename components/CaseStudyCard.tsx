@@ -5,14 +5,15 @@ type CaseStudyCardProps = {
   titleMs: string;
   taglineEn: string;
   taglineMs: string;
+  className?: string;
 };
 
 /** Quiet preview card linking to a case study on mfrashad.com. The whole card is one link. */
-export default function CaseStudyCard({ url, image, titleEn, titleMs, taglineEn, taglineMs }: CaseStudyCardProps) {
+export default function CaseStudyCard({ url, image, titleEn, titleMs, taglineEn, taglineMs, className = "mt-8" }: CaseStudyCardProps) {
   return (
     <a
       href={url}
-      className="mt-8 block overflow-hidden rounded-xl border border-[var(--color-border-subtle)] bg-white/60 no-underline transition-colors hover:bg-white"
+      className={`${className} block overflow-hidden rounded-xl border border-[var(--color-border-subtle)] bg-white/60 no-underline transition-colors hover:bg-white`}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={image} alt={titleEn} width={1200} height={750} loading="lazy" className="block h-auto w-full" />
