@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Section from "@/components/Section";
 import MediaGallery from "@/components/MediaGallery";
 import { getJson, type GalleryItem } from "@/lib/content";
 
-export const metadata: Metadata = {
-  title: "Gallery",
-  description: "Photos and videos of Tagunggu' demonstrations and workshops.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Gallery: Tagunggu' Demonstrations and Workshops",
+  description:
+    "Photos and videos of Tagunggu' demonstrations and workshops.",
+  path: "/gallery",
+});
 
 export default function GalleryPage() {
   const items = getJson<GalleryItem>("gallery.json");

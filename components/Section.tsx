@@ -18,7 +18,7 @@ export default function Section({ eyebrow, title, intro, children, className }: 
             </p>
           )}
           {title && (
-            <h2 className="text-3xl font-700 text-[var(--color-ink)] sm:text-4xl">{title}</h2>
+            <h1 className="text-3xl font-700 text-[var(--color-ink)] sm:text-4xl">{title}</h1>
           )}
           {intro && <p className="mt-3 text-[var(--color-ink-soft)]">{intro}</p>}
         </header>

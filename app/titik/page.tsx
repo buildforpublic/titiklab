@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Section from "@/components/Section";
 import TitikCard from "@/components/TitikCard";
 import { getAllTitik } from "@/lib/content";
 
-export const metadata: Metadata = {
-  title: "The Five Titik",
+export const metadata: Metadata = pageMeta({
+  title: "The Five Titik of Tagunggu'",
   description:
     "Explore five core titik of Tagunggu'—Tabawan, Tarirai, Limbayan, Lellang and Luvak-luvak—with Senai-senai documented as an additional rhythm.",
-};
+  path: "/titik",
+});
 
 export default function TitikIndexPage() {
   const titik = getAllTitik();

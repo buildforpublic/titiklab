@@ -3,6 +3,30 @@ import TitikCard from "@/components/TitikCard";
 import { getAllTitik, getJson, type Person } from "@/lib/content";
 import { SITE } from "@/lib/constants";
 
+const homeJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE.url}/#website`,
+      name: SITE.name,
+      url: SITE.url,
+      description: SITE.description,
+      publisher: { "@id": `${SITE.url}/#organization` },
+    },
+    {
+      "@type": "Organization",
+      "@id": `${SITE.url}/#organization`,
+      name: SITE.name,
+      url: SITE.url,
+      logo: `${SITE.url}/media/gallery/titiklab-logo-mark.png`,
+      description: SITE.description,
+      sameAs: [SITE.github],
+      creator: { "@id": "https://www.buildforpublic.com/#organization" },
+    },
+  ],
+};
+
 export default function HomePage() {
   const titik = getAllTitik();
   const malayTitik = getAllTitik("ms");
@@ -10,6 +34,7 @@ export default function HomePage() {
 
   return (
     <div className="px-4 py-8 sm:px-6">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
       <div className="paper-shell mx-auto max-w-6xl">
         <section className="hero-photo min-h-[360px] border-b border-[var(--color-border)] px-6 py-16 text-white sm:px-10 lg:min-h-[420px] lg:px-14">
           <div className="max-w-xl">

@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Section from "@/components/Section";
 import InstrumentCard from "@/components/InstrumentCard";
 import { getJson, getMarkdown, type Instrument } from "@/lib/content";
 
-export const metadata: Metadata = {
-  title: "Instruments",
-  description: "The musical instruments used in a Tagunggu' ensemble.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Instruments of a Tagunggu' Ensemble",
+  description:
+    "The musical instruments used in a Tagunggu' ensemble: kulintangan, agung, gandang and more.",
+  path: "/instruments",
+});
 
 export default function InstrumentsPage() {
   const instruments = getJson<Instrument>("instruments.json");

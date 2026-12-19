@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Section from "@/components/Section";
 import { getJson } from "@/lib/content";
 
-export const metadata: Metadata = {
-  title: "Resources",
-  description: "Downloadable educational resources for learning Tagunggu'.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Educational Resources for Learning Tagunggu'",
+  description:
+    "Downloadable educational resources for learning Tagunggu'.",
+  path: "/resources",
+});
 
 type Resource = {
   title: string;

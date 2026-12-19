@@ -56,29 +56,32 @@ export default function RashadPage() {
 
       <p className="mt-6 text-[var(--color-ink-soft)]">
         <span className="lang-en">
-          TitikLab is built in public by the <a href="/build-for-public" className={linkClass}>Build for Public</a> volunteer community, which Rashad founded.
+          TitikLab is built in public by the Build for Public volunteer community, which Rashad founded.
         </span>
         <span className="lang-ms">
-          TitikLab dibina secara terbuka oleh komuniti sukarelawan <a href="/build-for-public" className={linkClass}>Build for Public</a>, yang diasaskan oleh Rashad.
+          TitikLab dibina secara terbuka oleh komuniti sukarelawan Build for Public, yang diasaskan oleh Rashad.
         </span>
       </p>
 
       <p className="mt-4 text-[var(--color-ink-soft)]">
         <span className="lang-en">
-          <a href="https://www.mfrashad.com" className={linkClass}>Muhammad Fathy Rashad</a>, who goes by Rashad, is an AI
-          engineer and the co-founder &amp; CTO of Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>), used by
-          a venture-backed startup that raised US$110K and is used by over 40,000 people. He published research with MIT on CreativeGAN at 19, has given 30+ talks on AI and technology,
-          and judges hackathons. He also makes advocacy content on AI safety for 40K+ followers across TikTok, Instagram, LinkedIn and X, and founded Build
-          for Public (<a href="https://buildforpublic.com" className={linkClass}>buildforpublic.com</a>), a volunteer community
-          that builds open-source tech for NGOs and the public good.
+          <a href="https://www.mfrashad.com" className={linkClass}>Muhammad Fathy Rashad</a>, or Rashad, is an AI engineer who
+          wants useful technology to be open and community-owned. He founded <a href="/build-for-public" className={linkClass}>Build for Public</a>,
+          a volunteer community that builds open-source tech for NGOs and the public good. He is also the co-founder &amp; CTO of
+          Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>), a venture-backed startup that raised US$110K and
+          is used by over 40,000 people. He published research with MIT on CreativeGAN at 19, has given 30+ talks on AI and
+          technology, judges hackathons, and makes advocacy content on AI safety for 40K+ followers across TikTok, Instagram,
+          LinkedIn and X.
         </span>
         <span className="lang-ms">
-          <a href="https://www.mfrashad.com" className={linkClass}>Muhammad Fathy Rashad</a>, yang dikenali sebagai Rashad,
-          ialah seorang jurutera AI dan pengasas bersama serta CTO Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>),
-          sebuah syarikat permulaan yang disokong modal teroka dan telah mengumpul US$110K, serta digunakan oleh lebih 40,000 orang. Beliau menerbitkan penyelidikan bersama MIT mengenai CreativeGAN pada usia 19
-          tahun, telah menyampaikan lebih 30 ceramah tentang AI dan teknologi, dan menjadi hakim hackathon. Beliau juga menghasilkan kandungan advokasi mengenai keselamatan AI untuk lebih 40K pengikut di TikTok, Instagram, LinkedIn dan X, serta mengasaskan Build for Public
-          (<a href="https://buildforpublic.com" className={linkClass}>buildforpublic.com</a>), sebuah komuniti sukarelawan yang
-          membina teknologi sumber terbuka untuk NGO dan kebaikan awam.
+          <a href="https://www.mfrashad.com" className={linkClass}>Muhammad Fathy Rashad</a>, atau Rashad, ialah seorang jurutera AI
+          yang mahu teknologi yang berguna bersifat terbuka dan dimiliki komuniti. Beliau mengasaskan <a href="/build-for-public" className={linkClass}>Build for Public</a>,
+          sebuah komuniti sukarelawan yang membina teknologi sumber terbuka (open-source) untuk NGO dan kebaikan awam. Beliau juga
+          pengasas bersama serta CTO Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>), sebuah syarikat permulaan
+          yang disokong modal teroka dan telah mengumpul US$110K, serta digunakan oleh lebih 40,000 orang. Beliau menerbitkan
+          penyelidikan bersama MIT mengenai CreativeGAN pada usia 19 tahun, telah menyampaikan lebih 30 ceramah tentang AI dan
+          teknologi, menjadi hakim hackathon, serta menghasilkan kandungan advokasi mengenai keselamatan AI untuk lebih 40K pengikut
+          di TikTok, Instagram, LinkedIn dan X.
         </span>
       </p>
 

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import Section from "@/components/Section";
 import AudioPlayer from "@/components/AudioPlayer";
+import { pageMeta } from "@/lib/seo";
 import { getAllTitik, getTitik, type Titik } from "@/lib/content";
 
 export function generateStaticParams() {
@@ -17,10 +18,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const titik = getTitik(slug);
   if (!titik) return { title: "Titik not found" };
-  return {
-    title: titik.name,
+  return pageMeta({
+    title: `${titik.name}: a Tagunggu' titik`,
     description: `${titik.name} — ${titik.meaning || "a traditional titik of Tagunggu'"}.`,
-  };
+    path: `/titik/${slug}`,
+  });
 }
 
 function TitikContent({ titik, language }: { titik: Titik; language: "en" | "ms" }) {

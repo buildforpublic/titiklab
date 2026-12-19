@@ -1,0 +1,17 @@
+# TitikLab
+
+> TitikLab is a community-owned educational website preserving Tagunggu', the traditional Bajau kulintangan music of Semporna, Sabah.
+
+TitikLab lets people learn the history of Tagunggu', the five core titik (rhythm patterns), and the instruments of the ensemble. It is community-owned and built in public by the Build for Public volunteer community (https://buildforpublic.com), founded by Muhammad Fathy Rashad (https://www.mfrashad.com), together with partners Cikgu Rosley and Sulimbag Jawtee. The site is available in English and Bahasa Malaysia.
+
+## Key pages
+
+- [Home](https://www.titiklab.org/): overview of TitikLab and the five titik
+- [History](https://www.titiklab.org/history): history and cultural significance of Tagunggu'
+- [The Five Titik](https://www.titiklab.org/titik): Tabawan, Tarirai, Limbayan, Lellang and Luvak-luvak, plus Senai-senai
+- [Instruments](https://www.titiklab.org/instruments): the instruments of a Tagunggu' ensemble
+- [Gallery](https://www.titiklab.org/gallery): photos and videos of demonstrations and workshops
+- [Resources](https://www.titiklab.org/resources): downloadable educational resources
+- [About](https://www.titiklab.org/about): the people and community behind TitikLab
+- [Build for Public](https://www.titiklab.org/build-for-public): the volunteer community that builds TitikLab in public
+- [Rashad](https://www.titiklab.org/people/rashad): profile of the Build for Public founder

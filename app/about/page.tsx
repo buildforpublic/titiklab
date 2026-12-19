@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Section from "@/components/Section";
 import WebsiteRating from "@/components/WebsiteRating";
 import { getJson, type Person } from "@/lib/content";
 import { SITE } from "@/lib/constants";
 
-export const metadata: Metadata = {
-  title: "About",
-  description: "About TitikLab and its community partners.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "About TitikLab and Its Community Partners",
+  description:
+    "About TitikLab and its community partners.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   const people = getJson<Person>("people.json");

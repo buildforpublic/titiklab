@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -34,10 +35,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const instrument = getInstrument(slug);
   if (!instrument) return { title: "Instrument not found" };
-  return {
-    title: instrument.name,
+  return pageMeta({
+    title: `${instrument.name}: Tagunggu' instrument`,
     description: instrument.description,
-  };
+    path: `/instruments/${slug}`,
+  });
 }
 
 function InstrumentContent({

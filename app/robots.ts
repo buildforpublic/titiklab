@@ -3,7 +3,10 @@ import { SITE } from "@/lib/constants";
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: { userAgent: "*", allow: "/" },
+    rules: [
+      { userAgent: "*", allow: "/" },
+      { userAgent: ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot", "Google-Extended"], allow: "/" },
+    ],
     sitemap: `${SITE.url}/sitemap.xml`,
   };
 }

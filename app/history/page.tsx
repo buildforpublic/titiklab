@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { marked } from "marked";
 import Section from "@/components/Section";
 import { getMarkdown } from "@/lib/content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "History & Cultural Significance",
   description:
     "The history and cultural significance of Tagunggu', the traditional Bajau kulintangan music of Semporna, Sabah.",
-};
+  path: "/history",
+});
 
 function historySections(body: string) {
   return body

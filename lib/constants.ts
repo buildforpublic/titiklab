@@ -4,8 +4,8 @@ export const SITE = {
   // TODO: Domain not confirmed yet. This is a placeholder used only to resolve
   // metadata/Open Graph URLs at build time. The site belongs to the NGO/community —
   // it is NOT a Build for Public subdomain. Replace once the real domain is decided.
-  domain: "titiklab.org",
-  url: "https://titiklab.org",
+  domain: "www.titiklab.org",
+  url: "https://www.titiklab.org",
   description:
     "An educational platform preserving and promoting Tagunggu' — the traditional Bajau kulintangan music of Semporna, Sabah. Learn the history, the five titik, the instruments, and the rhythms.",
   email: "hello@titiklab.org", // TODO: update with the project's real contact email
