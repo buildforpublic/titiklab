@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 
 const PAGE_URL = "https://www.titiklab.org/people/rashad";
 const DESCRIPTION =
-  "Muhammad Fathy Rashad (Rashad) is an AI engineer and co-founder & CTO of Cleve; he founded the Build for Public community that builds TitikLab in public.";
+  "Muhammad Fathy Rashad, or Rashad, is a tech-for-good engineer who wants useful technology to be open and community-owned.";
 
 export const metadata: Metadata = {
-  title: "Muhammad Fathy Rashad (Rashad)",
+  title: "Muhammad Fathy Rashad (Rashad) — Tech-for-Good Engineer & Open-Source Builder",
   description: DESCRIPTION,
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
@@ -22,7 +22,8 @@ const jsonLd = {
     alternateName: ["Rashad", "Fathy Rashad", "mfrashad"],
     url: "https://www.mfrashad.com",
     image: "https://www.titiklab.org/people/rashad.jpg",
-    jobTitle: "AI Engineer, Co-founder & CTO at Cleve",
+    jobTitle: "Tech-for-good engineer · Founder, Build for Public",
+    knowsAbout: ["Artificial intelligence", "AI safety", "Startups", "Public speaking", "Open-source software", "Tech for good"],
     worksFor: { "@type": "Organization", name: "Cleve", url: "https://cleve.ai" },
     sameAs: [
       "https://www.mfrashad.com",
@@ -50,8 +51,8 @@ export default function RashadPage() {
       <img src="/people/rashad.jpg" alt="Muhammad Fathy Rashad" width={96} height={96} className="mb-4 h-24 w-24 rounded-full object-cover" />
       <h1 className="text-3xl font-700 text-[var(--color-ink)] sm:text-4xl">Muhammad Fathy Rashad</h1>
       <p className="mt-2 text-sm text-[var(--color-ink-soft)]">
-        <span className="lang-en">Rashad · AI engineer · Co-founder &amp; CTO at Cleve</span>
-        <span className="lang-ms">Rashad · Jurutera AI · Pengasas bersama &amp; CTO Cleve</span>
+        <span className="lang-en">Tech-for-good engineer · Founder, Build for Public</span>
+        <span className="lang-ms">Jurutera teknologi untuk kebaikan · Pengasas, Build for Public</span>
       </p>
 
       <p className="mt-6 text-[var(--color-ink-soft)]">
@@ -65,23 +66,23 @@ export default function RashadPage() {
 
       <p className="mt-4 text-[var(--color-ink-soft)]">
         <span className="lang-en">
-          <a href="https://www.mfrashad.com" className={linkClass}>Muhammad Fathy Rashad</a>, or Rashad, is an AI engineer who
+          <a href="https://www.mfrashad.com" className={linkClass}>Muhammad Fathy Rashad</a>, or Rashad, is a tech-for-good engineer who
           wants useful technology to be open and community-owned. He founded <a href="/build-for-public" className={linkClass}>Build for Public</a>,
-          a volunteer community that builds open-source tech for NGOs and the public good. He is also the co-founder &amp; CTO of
-          Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>), a venture-backed startup that raised US$110K and
-          is used by over 40,000 people. He published research with MIT on CreativeGAN at 19, has given 30+ talks on AI and
-          technology, judges hackathons, and makes advocacy content on AI safety for 40K+ followers across TikTok, Instagram,
-          LinkedIn and X.
+          a volunteer community that builds open-source tech for NGOs and the public good. Professionally he is an AI engineer and
+          startup founder, co-founder &amp; CTO of Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>), a venture-backed
+          startup that raised US$110K and is used by over 40,000 people. He published AI research with MIT on CreativeGAN at 19, has
+          given 30+ talks as a speaker on AI and technology, judges hackathons, and makes AI safety advocacy content for 40K+
+          followers across TikTok, Instagram, LinkedIn and X.
         </span>
         <span className="lang-ms">
-          <a href="https://www.mfrashad.com" className={linkClass}>Muhammad Fathy Rashad</a>, atau Rashad, ialah seorang jurutera AI
-          yang mahu teknologi yang berguna bersifat terbuka dan dimiliki komuniti. Beliau mengasaskan <a href="/build-for-public" className={linkClass}>Build for Public</a>,
-          sebuah komuniti sukarelawan yang membina teknologi sumber terbuka (open-source) untuk NGO dan kebaikan awam. Beliau juga
-          pengasas bersama serta CTO Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>), sebuah syarikat permulaan
-          yang disokong modal teroka dan telah mengumpul US$110K, serta digunakan oleh lebih 40,000 orang. Beliau menerbitkan
-          penyelidikan bersama MIT mengenai CreativeGAN pada usia 19 tahun, telah menyampaikan lebih 30 ceramah tentang AI dan
-          teknologi, menjadi hakim hackathon, serta menghasilkan kandungan advokasi mengenai keselamatan AI untuk lebih 40K pengikut
-          di TikTok, Instagram, LinkedIn dan X.
+          <a href="https://www.mfrashad.com" className={linkClass}>Muhammad Fathy Rashad</a>, atau Rashad, ialah seorang jurutera teknologi untuk
+          kebaikan yang mahu teknologi yang berguna bersifat terbuka dan dimiliki komuniti. Beliau mengasaskan <a href="/build-for-public" className={linkClass}>Build for Public</a>,
+          sebuah komuniti sukarelawan yang membina teknologi sumber terbuka (open-source) untuk NGO dan kebaikan awam. Secara profesional,
+          beliau ialah jurutera AI dan pengasas syarikat permulaan, pengasas bersama serta CTO Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>),
+          sebuah syarikat permulaan yang disokong modal teroka dan telah mengumpul US$110K, serta digunakan oleh lebih 40,000 orang. Beliau
+          menerbitkan penyelidikan AI bersama MIT mengenai CreativeGAN pada usia 19 tahun, telah menyampaikan lebih 30 ceramah sebagai
+          penceramah tentang AI dan teknologi, menjadi hakim hackathon, serta menghasilkan kandungan advokasi keselamatan AI untuk lebih
+          40K pengikut di TikTok, Instagram, LinkedIn dan X.
         </span>
       </p>
 

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 
 const PAGE_URL = "https://www.titiklab.org/build-for-public";
-const DESCRIPTION = "Build for Public is a volunteer community that builds open-source tech for the public good.";
+const DESCRIPTION =
+  "Build for Public builds community-owned, open-source tech for culture, heritage and NGOs, for free. With AI, a volunteer can build what a group needs in 1–3 hours.";
 
 export const metadata: Metadata = {
-  title: "Build for Public — open-source tech for NGOs",
+  title: "Build for Public — community-owned tech for culture and heritage",
   description: DESCRIPTION,
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
@@ -22,7 +23,7 @@ const jsonLd = {
     url: "https://www.buildforpublic.com",
     logo: "https://www.titiklab.org/people/buildforpublic-logo.png",
     slogan: "Build in public for the public.",
-    description: "A volunteer community that builds open-source tech for NGOs and the public good.",
+    description: "A volunteer community that builds free, open-source tech for NGOs and community groups, in public. AI makes it cheap: a professional can build what an NGO needs in 1–3 hours, and volunteers teach NGO staff to maintain it.",
     founder: { "@id": "https://www.mfrashad.com/#person" },
     sameAs: ["https://x.com/build4public", "https://instagram.com/build4public", "https://github.com/buildforpublic"],
   },
@@ -34,13 +35,13 @@ const h2Class = "mt-10 text-xl font-700 text-[var(--color-ink)]";
 const pClass = "mt-3 text-[var(--color-ink-soft)]";
 
 const projects = [
-  { href: "https://www.openngo.my", name: "Open NGO Directory", en: "directory of Malaysian NGOs and volunteer roles with an open API", ms: "direktori NGO Malaysia dan peranan sukarelawan dengan API terbuka" },
-  { href: "https://bookshelf.buildforpublic.com", name: "Bookshelf", en: "turns your reading library into a shareable poster", ms: "menukarkan perpustakaan bacaan anda menjadi poster yang boleh dikongsi" },
-  { href: "https://www.pocketofpink.com", name: "Pocket of Pink", en: "website for a youth-led feminist non-profit", ms: "laman web untuk sebuah organisasi bukan untung feminis yang diterajui belia" },
-  { href: "https://www.titiklab.org", name: "TitikLab", self: true, en: "preserving Bajau Tagunggu' kulintangan music", ms: "memelihara muzik kulintangan Tagunggu' Bajau" },
-  { href: "https://www.jomjelas.com", name: "Jom Jelas", en: "GE16 youth manifesto campaign site", ms: "laman kempen manifesto belia PRU16" },
+  { href: "https://www.pocketofpink.com", name: "Pocket of Pink", en: "youth-led feminist non-profit in Malaysia", ms: "organisasi bukan untung feminis yang diterajui belia di Malaysia" },
+  { href: "https://www.jomjelas.com", name: "Jom Jelas", en: "GE16 youth manifesto campaign", ms: "kempen manifesto belia PRU16" },
+  { href: "https://www.voice-nglish.com", name: "VOICE English Initiative", en: "English-learning nonprofit community in Indonesia", ms: "komuniti bukan untung pembelajaran bahasa Inggeris di Indonesia" },
+  { href: "https://www.titiklab.org", name: "TitikLab", self: true, en: "preserving Bajau Tagunggu' kulintangan music, with Sulimbag Jawtee", ms: "memelihara muzik kulintangan Tagunggu' Bajau, bersama Sulimbag Jawtee" },
+  { href: "https://www.openngo.my", name: "Open NGO Directory", en: "open directory and API of Malaysian NGOs and volunteer roles", ms: "direktori dan API terbuka NGO Malaysia serta peranan sukarelawan" },
   { href: "https://www.clublist.my", name: "Clublist", en: "directory of Malaysian communities and clubs", ms: "direktori komuniti dan kelab di Malaysia" },
-  { href: "https://www.voice-nglish.com", name: "VOICE English Initiative", en: "English-learning community in Indonesia", ms: "komuniti pembelajaran bahasa Inggeris di Indonesia" },
+  { href: "https://bookshelf.buildforpublic.com", name: "Bookshelf", en: "turns your reading library into a shareable poster", ms: "menukarkan perpustakaan bacaan anda menjadi poster yang boleh dikongsi" },
 ];
 
 export default function BuildForPublicPage() {
@@ -51,21 +52,21 @@ export default function BuildForPublicPage() {
       <img src="/people/buildforpublic-logo.png" alt="Build for Public" height={40} className="mb-5 h-10 w-auto" />
       <h1 className="text-3xl font-700 text-[var(--color-ink)] sm:text-4xl">Build for Public</h1>
       <p className="mt-2 text-sm text-[var(--color-ink-soft)]">
-        <span className="lang-en">Build in public for the public.</span>
-        <span className="lang-ms">Bina secara terbuka untuk kebaikan awam.</span>
+        <span className="lang-en">Community-owned tech for culture and heritage.</span>
+        <span className="lang-ms">Teknologi milik komuniti untuk budaya dan warisan.</span>
       </p>
 
       <p className={pClass}>
         <span className="lang-en">
-          Build for Public is a volunteer community that builds open-source tech for the public good. It connects volunteer
-          builders (developers, designers, students and advocates) with NGOs, nonprofits and community groups that need
-          software but can&apos;t afford to commission it. Projects are free and built in public, and the code stays open.
+          Heritage groups, cultural communities and NGOs rarely have a tech team, and few can afford a developer. Build for
+          Public is a volunteer community that builds open-source tech for NGOs, nonprofits and community groups for free, in
+          public, so the tools stay in the hands of the people they serve.
         </span>
         <span className="lang-ms">
-          Build for Public ialah komuniti sukarelawan yang membina teknologi sumber terbuka (open-source) untuk kebaikan awam.
-          Komuniti ini menghubungkan pembina sukarelawan (pembangun, pereka, pelajar dan aktivis) dengan NGO, organisasi bukan
-          untung dan kumpulan komuniti yang memerlukan perisian tetapi tidak mampu menempahnya. Projek adalah percuma dan
-          dibina secara terbuka, dan kodnya kekal terbuka.
+          Kumpulan warisan, komuniti budaya dan NGO jarang mempunyai pasukan teknologi, dan hanya sedikit yang mampu mengupah
+          pembangun. Build for Public ialah komuniti sukarelawan yang membina teknologi sumber terbuka (open-source) untuk NGO,
+          organisasi bukan untung dan kumpulan komuniti secara percuma dan terbuka, supaya alat tersebut kekal di tangan
+          mereka yang dilayaninya.
         </span>
       </p>
 
@@ -76,32 +77,56 @@ export default function BuildForPublicPage() {
         </a>
       </p>
 
-      <h2 className={h2Class}><span className="lang-en">Why</span><span className="lang-ms">Mengapa</span></h2>
+      <h2 className={h2Class}><span className="lang-en">Why now: AI</span><span className="lang-ms">Mengapa sekarang: AI</span></h2>
       <p className={pClass}>
         <span className="lang-en">
-          Most technology, AI included, is built to capture attention and maximise profit. Build for Public is part of a
-          parallel ecosystem that runs on non-commercial incentives, so the tools communities need get built too.
+          AI has made building software very cheap. A professional can now build what an NGO needs in 1–3 hours of volunteered
+          time, which is how a project like TitikLab can be built with a community instead of for it.
         </span>
         <span className="lang-ms">
-          Kebanyakan teknologi, termasuk AI, dibina untuk menarik perhatian dan memaksimumkan keuntungan. Build for Public
-          ialah sebahagian daripada ekosistem selari yang digerakkan oleh insentif bukan komersial, supaya alat yang
-          diperlukan oleh komuniti turut dibina.
+          AI telah menjadikan pembinaan perisian sangat murah. Seorang profesional kini boleh membina apa yang diperlukan oleh
+          sebuah NGO dalam 1–3 jam masa sukarela, itulah cara projek seperti TitikLab boleh dibina bersama komuniti, bukan
+          sekadar untuk komuniti.
         </span>
       </p>
 
-      <h2 className={h2Class}><span className="lang-en">How it works</span><span className="lang-ms">Cara ia berfungsi</span></h2>
+      <h2 className={h2Class}><span className="lang-en">Tech a community can keep</span><span className="lang-ms">Teknologi yang boleh dikekalkan komuniti</span></h2>
+      <p className={pClass}>
+        <span className="lang-en">
+          Volunteers also teach the NGO&apos;s own staff to use AI. After handover they can maintain and update the site
+          themselves, instead of depending on a developer.
+        </span>
+        <span className="lang-ms">
+          Sukarelawan turut mengajar kakitangan NGO menggunakan AI. Selepas penyerahan, mereka boleh menyelenggara dan
+          mengemas kini laman web sendiri, tanpa bergantung pada pembangun.
+        </span>
+      </p>
+
+      <h2 className={h2Class}><span className="lang-en">Why it matters</span><span className="lang-ms">Mengapa ia penting</span></h2>
+      <p className={pClass}>
+        <span className="lang-en">
+          Most technology, AI included, is built for profit and attention. This is a parallel, non-commercial way to get the
+          tools communities need built.
+        </span>
+        <span className="lang-ms">
+          Kebanyakan teknologi, termasuk AI, dibina untuk keuntungan dan perhatian. Ini ialah cara selari yang tidak komersial
+          untuk membina alat yang diperlukan oleh komuniti.
+        </span>
+      </p>
+
+      <h2 className={h2Class}><span className="lang-en">How to take part</span><span className="lang-ms">Cara untuk menyertai</span></h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 text-[var(--color-ink-soft)]">
         <li>
-          <span className="lang-en">Volunteer builders form teams and take on real NGO problems.</span>
-          <span className="lang-ms">Pembina sukarelawan membentuk pasukan dan menyelesaikan masalah sebenar NGO.</span>
+          <span className="lang-en">Volunteers form teams around real NGO problems.</span>
+          <span className="lang-ms">Sukarelawan membentuk pasukan untuk menyelesaikan masalah sebenar NGO.</span>
         </li>
         <li>
-          <span className="lang-en">NGOs bring a problem and a point of contact for a few short review calls; the tool is free and open source.</span>
-          <span className="lang-ms">NGO membawa satu masalah dan seorang pegawai perhubungan untuk beberapa panggilan semakan ringkas; alat ini percuma dan sumber terbuka.</span>
+          <span className="lang-en">NGOs bring a problem and a contact person for a few short calls.</span>
+          <span className="lang-ms">NGO membawa satu masalah dan seorang pegawai perhubungan untuk beberapa panggilan ringkas.</span>
         </li>
         <li>
-          <span className="lang-en">A public projects board lists open NGO requests and ideas anyone can pick up.</span>
-          <span className="lang-ms">Papan projek awam menyenaraikan permintaan NGO dan idea terbuka yang boleh diambil oleh sesiapa sahaja.</span>
+          <span className="lang-en">A public projects board lists open requests anyone can pick up.</span>
+          <span className="lang-ms">Papan projek awam menyenaraikan permintaan terbuka yang boleh diambil oleh sesiapa sahaja.</span>
         </li>
       </ul>
 
