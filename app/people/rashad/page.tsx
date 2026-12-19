@@ -76,8 +76,8 @@ export default function RashadPage() {
           a volunteer community that builds open-source tech for NGOs and the public good. Professionally he is an AI engineer and
           startup founder, co-founder &amp; CTO of Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>), a venture-backed
           startup that raised US$110K and is used by over 40,000 people. He published AI research with MIT on CreativeGAN at 19, has
-          given 30+ talks as a speaker on AI and technology, judges hackathons, and makes AI safety advocacy content for 40K+
-          followers across TikTok, Instagram, LinkedIn and X.
+          given 30+ talks as a speaker on AI and technology, judges hackathons, and makes AI safety advocacy content that has reached
+          10M+ views and 40K+ followers across TikTok, Instagram, LinkedIn and X.
         </span>
         <span className="lang-ms">
           <a href="https://www.mfrashad.com" className={linkClass}>Muhammad Fathy Rashad</a>, atau Rashad, ialah seorang jurutera teknologi untuk
@@ -86,8 +86,8 @@ export default function RashadPage() {
           beliau ialah jurutera AI dan pengasas syarikat permulaan, pengasas bersama serta CTO Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>),
           sebuah syarikat permulaan yang disokong modal teroka dan telah mengumpul US$110K, serta digunakan oleh lebih 40,000 orang. Beliau
           menerbitkan penyelidikan AI bersama MIT mengenai CreativeGAN pada usia 19 tahun, telah menyampaikan lebih 30 ceramah sebagai
-          penceramah tentang AI dan teknologi, menjadi hakim hackathon, serta menghasilkan kandungan advokasi keselamatan AI untuk lebih
-          40K pengikut di TikTok, Instagram, LinkedIn dan X.
+          penceramah tentang AI dan teknologi, menjadi hakim hackathon, serta menghasilkan kandungan advokasi keselamatan AI yang telah
+          mencapai 10 juta+ tontonan dan lebih 40K pengikut di TikTok, Instagram, LinkedIn dan X.
         </span>
       </p>
 
