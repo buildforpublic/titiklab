@@ -44,7 +44,9 @@ const linkClass =
 
 export default function RashadPage() {
   return (
-    <section className="mx-auto max-w-2xl px-5 py-12">
+    <div className="profile-page">
+      <div className="profile-hero-band" aria-hidden="true" />
+    <section className="relative mx-auto max-w-2xl px-5 py-12">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -113,5 +115,6 @@ export default function RashadPage() {
         <li><a href="https://instagram.com/rashadventure" className={linkClass}>Instagram</a></li>
       </ul>
     </section>
+    </div>
   );
 }

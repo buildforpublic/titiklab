@@ -1669,3 +1669,30 @@ body:has(.launch-experience) {
 @keyframes logo-corona {
   to { filter: drop-shadow(0 0 55px rgba(255, 211, 119, 0.86)); transform: scale(1.035); }
 }
+
+/* Profile / Build for Public pages: confine the photo background to a short top band that fades out,
+   instead of the viewport-fixed photo that ends with a hard edge across the content. */
+body:has(.profile-page) {
+  background:
+    radial-gradient(circle at 16% 10%, rgba(216, 135, 34, 0.18), transparent 34rem),
+    radial-gradient(circle at 88% 20%, rgba(129, 0, 0, 0.16), transparent 28rem),
+    linear-gradient(rgba(248, 239, 228, 0.86), rgba(255, 247, 236, 0.95));
+  background-attachment: fixed, fixed, fixed;
+  background-repeat: no-repeat;
+}
+
+.profile-page {
+  position: relative;
+}
+
+.profile-hero-band {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 22rem;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(248, 239, 228, 0.86), rgba(255, 247, 236, 0.95)),
+    url("/media/gallery/performance-illustration-bg.png") center top / min(1100px, 92vw) auto no-repeat;
+  -webkit-mask-image: linear-gradient(to bottom, #000 35%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 35%, transparent 100%);
+}

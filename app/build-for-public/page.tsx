@@ -47,7 +47,9 @@ const projects = [
 
 export default function BuildForPublicPage() {
   return (
-    <section className="mx-auto max-w-2xl px-5 py-12">
+    <div className="profile-page">
+      <div className="profile-hero-band" aria-hidden="true" />
+    <section className="relative mx-auto max-w-2xl px-5 py-12">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/people/buildforpublic-logo.png" alt="Build for Public" height={40} className="mb-5 h-10 w-auto" />
@@ -174,5 +176,6 @@ export default function BuildForPublicPage() {
         </li>
       </ul>
     </section>
+    </div>
   );
 }
