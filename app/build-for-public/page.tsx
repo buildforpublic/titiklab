@@ -78,29 +78,22 @@ export default function BuildForPublicPage() {
         </a>
       </p>
 
-      <h2 className={h2Class}><span className="lang-en">Why now: AI</span><span className="lang-ms">Mengapa sekarang: AI</span></h2>
+      <h2 className={h2Class}><span className="lang-en">Why volunteers?</span><span className="lang-ms">Mengapa sukarelawan?</span></h2>
       <p className={pClass}>
-        <span className="lang-en">
-          AI has made building software very cheap. A professional can now build what an NGO needs in 1–3 hours of volunteered
-          time, which is how a project like TitikLab can be built with a community instead of for it.
-        </span>
-        <span className="lang-ms">
-          AI telah menjadikan pembinaan perisian sangat murah. Seorang profesional kini boleh membina apa yang diperlukan oleh
-          sebuah NGO dalam 1–3 jam masa sukarela, itulah cara projek seperti TitikLab boleh dibina bersama komuniti, bukan
-          sekadar untuk komuniti.
-        </span>
+        <span className="lang-en">Community groups like the keepers of Tagunggu&apos; music rarely have a developer or the money to hire one. Volunteers fill that gap, and because the work is non-commercial, what they build is public infrastructure for the people it serves.</span>
+        <span className="lang-ms">Kumpulan komuniti seperti penjaga muzik Tagunggu&apos; jarang mempunyai pembangun atau wang untuk mengupahnya. Sukarelawan mengisi jurang itu, dan kerana kerja ini tidak komersial, apa yang dibina menjadi infrastruktur awam untuk mereka yang dilayaninya.</span>
       </p>
 
-      <h2 className={h2Class}><span className="lang-en">Tech a community can keep</span><span className="lang-ms">Teknologi yang boleh dikekalkan komuniti</span></h2>
+      <h2 className={h2Class}><span className="lang-en">Why now?</span><span className="lang-ms">Mengapa sekarang?</span></h2>
       <p className={pClass}>
-        <span className="lang-en">
-          Volunteers also teach the NGO&apos;s own staff to use AI. After handover they can maintain and update the site
-          themselves, instead of depending on a developer.
-        </span>
-        <span className="lang-ms">
-          Sukarelawan turut mengajar kakitangan NGO menggunakan AI. Selepas penyerahan, mereka boleh menyelenggara dan
-          mengemas kini laman web sendiri, tanpa bergantung pada pembangun.
-        </span>
+        <span className="lang-en">AI has made software cheap to build. A professional can put together a useful tool in 1–3 hours of volunteered time.</span>
+        <span className="lang-ms">AI telah menjadikan perisian murah untuk dibina. Seorang profesional boleh menyiapkan alat yang berguna dalam 1–3 jam masa sukarela.</span>
+      </p>
+
+      <h2 className={h2Class}><span className="lang-en">What happens after launch?</span><span className="lang-ms">Apa yang berlaku selepas pelancaran?</span></h2>
+      <p className={pClass}>
+        <span className="lang-en">Volunteers teach the staff to use AI, so the group can update and fix the site on its own after the handover.</span>
+        <span className="lang-ms">Sukarelawan mengajar kakitangan menggunakan AI, supaya kumpulan itu boleh mengemas kini dan membaiki laman web sendiri selepas penyerahan.</span>
       </p>
 
       <CaseStudyCard
@@ -111,18 +104,6 @@ export default function BuildForPublicPage() {
         taglineEn="A digital-volunteering movement where builders make free, open-source websites for NGOs in a day, then hand them over so the staff can keep them running with AI."
         taglineMs="Gerakan sukarelawan digital di mana pembina menghasilkan laman web sumber terbuka percuma untuk NGO dalam sehari, kemudian menyerahkannya supaya kakitangan dapat menguruskannya dengan AI."
       />
-
-      <h2 className={h2Class}><span className="lang-en">Why it matters</span><span className="lang-ms">Mengapa ia penting</span></h2>
-      <p className={pClass}>
-        <span className="lang-en">
-          Most technology, AI included, is built for profit and attention. This is a parallel, non-commercial way to get the
-          tools communities need built.
-        </span>
-        <span className="lang-ms">
-          Kebanyakan teknologi, termasuk AI, dibina untuk keuntungan dan perhatian. Ini ialah cara selari yang tidak komersial
-          untuk membina alat yang diperlukan oleh komuniti.
-        </span>
-      </p>
 
       <h2 className={h2Class}><span className="lang-en">How to take part</span><span className="lang-ms">Cara untuk menyertai</span></h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 text-[var(--color-ink-soft)]">
