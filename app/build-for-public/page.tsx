@@ -40,6 +40,7 @@ const projects = [
   { href: "https://www.titiklab.org", name: "TitikLab", self: true, en: "preserving Bajau Tagunggu' kulintangan music", ms: "memelihara muzik kulintangan Tagunggu' Bajau" },
   { href: "https://www.jomjelas.com", name: "Jom Jelas", en: "GE16 youth manifesto campaign site", ms: "laman kempen manifesto belia PRU16" },
   { href: "https://www.clublist.my", name: "Clublist", en: "directory of Malaysian communities and clubs", ms: "direktori komuniti dan kelab di Malaysia" },
+  { href: "https://www.voice-nglish.com", name: "VOICE English Initiative", en: "English-learning community in Indonesia", ms: "komuniti pembelajaran bahasa Inggeris di Indonesia" },
 ];
 
 export default function BuildForPublicPage() {
