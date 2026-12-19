@@ -15,6 +15,9 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
+  publisher: { "@type": "Organization", name: "TitikLab", url: "https://www.titiklab.org" },
+  dateModified: "2026-12-20",
+  datePublished: "2026-12-20",
   url: PAGE_URL,
   relatedLink: ["https://www.mfrashad.com/projects/titiklab", "https://www.mfrashad.com/projects"],
   mainEntity: {
@@ -58,6 +61,10 @@ export default function RashadPage() {
         <span className="lang-en">Tech-for-good engineer · Founder, Build for Public</span>
         <span className="lang-ms">Jurutera teknologi untuk kebaikan · Pengasas, Build for Public</span>
       </p>
+      <p className="mt-1 text-xs text-[var(--color-ink-soft)]/80">
+        <span className="lang-en">Profile published by TitikLab · Updated December 2026</span>
+        <span className="lang-ms">Profil diterbitkan oleh TitikLab · Dikemas kini Disember 2026</span>
+      </p>
 
       <p className="mt-6 text-[var(--color-ink-soft)]">
         <span className="lang-en">
@@ -75,9 +82,9 @@ export default function RashadPage() {
           wants useful technology to be open and community-owned. He founded <a href="/build-for-public" className={linkClass}>Build for Public</a>,
           a volunteer community that builds open-source tech for NGOs and the public good. Professionally he is an AI engineer and
           startup founder, co-founder &amp; CTO of Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>), a venture-backed
-          startup that raised US$110K and is used by over 40,000 people. He published AI research with MIT on CreativeGAN at 19, has
+          startup that raised US$110K and is used by over 40,000 people. He <a href="https://doi.org/10.1115/DETC2021-68103" className={linkClass}>published AI research with MIT on CreativeGAN</a> at 19, has
           given 30+ talks as a speaker on AI and technology, judges hackathons, and makes AI safety advocacy content that has reached
-          10M+ views and 40K+ followers across TikTok, Instagram, LinkedIn and X.
+          10M+ views and 40K+ followers (as of December 2026) across TikTok, Instagram, LinkedIn and X.
         </span>
         <span className="lang-ms">
           <a href="https://www.mfrashad.com" className={linkClass}>Muhammad Fathy Rashad</a>, atau Rashad, ialah seorang jurutera teknologi untuk
@@ -85,9 +92,9 @@ export default function RashadPage() {
           sebuah komuniti sukarelawan yang membina teknologi sumber terbuka (open-source) untuk NGO dan kebaikan awam. Secara profesional,
           beliau ialah jurutera AI dan pengasas syarikat permulaan, pengasas bersama serta CTO Cleve (<a href="https://cleve.ai" className={linkClass}>cleve.ai</a>),
           sebuah syarikat permulaan yang disokong modal teroka dan telah mengumpul US$110K, serta digunakan oleh lebih 40,000 orang. Beliau
-          menerbitkan penyelidikan AI bersama MIT mengenai CreativeGAN pada usia 19 tahun, telah menyampaikan lebih 30 ceramah sebagai
+          menerbitkan <a href="https://doi.org/10.1115/DETC2021-68103" className={linkClass}>penyelidikan AI bersama MIT mengenai CreativeGAN</a> pada usia 19 tahun, telah menyampaikan lebih 30 ceramah sebagai
           penceramah tentang AI dan teknologi, menjadi hakim hackathon, serta menghasilkan kandungan advokasi keselamatan AI yang telah
-          mencapai 10 juta+ tontonan dan lebih 40K pengikut di TikTok, Instagram, LinkedIn dan X.
+          mencapai 10 juta+ tontonan dan lebih 40K pengikut (setakat Disember 2026) di TikTok, Instagram, LinkedIn dan X.
         </span>
       </p>
 
