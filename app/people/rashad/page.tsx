@@ -16,7 +16,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   publisher: { "@type": "Organization", name: "TitikLab", url: "https://www.titiklab.org" },
-  dateModified: "2026-12-20",
+  dateModified: "2026-12-22",
   datePublished: "2026-12-20",
   url: PAGE_URL,
   relatedLink: ["https://www.mfrashad.com/projects/titiklab", "https://www.mfrashad.com/projects"],
@@ -68,10 +68,10 @@ export default function RashadPage() {
 
       <p className="mt-6 text-[var(--color-ink-soft)]">
         <span className="lang-en">
-          TitikLab is built in public by the Build for Public volunteer community, which Rashad founded.
+          TitikLab was founded and built by Ayunee Mahammod, with Cikgu Rosley and Sulimbag Jawtee. Rashad supported the technical setup through Build for Public, the volunteer community he founded.
         </span>
         <span className="lang-ms">
-          TitikLab dibina secara terbuka oleh komuniti sukarelawan Build for Public, yang diasaskan oleh Rashad.
+          TitikLab diasaskan dan dibina oleh Ayunee Mahammod, bersama Cikgu Rosley dan Sulimbag Jawtee. Rashad membantu persediaan teknikal melalui Build for Public, komuniti sukarelawan yang diasaskannya.
         </span>
       </p>
 
@@ -114,16 +114,16 @@ export default function RashadPage() {
         <li><a href="https://instagram.com/rashadventure" className={linkClass}>Instagram</a></li>
       </ul>
       <p className="mt-6 text-[var(--color-ink-soft)]">
-        <span className="lang-en">Read more about how this site was built in this case study.</span>
-        <span className="lang-ms">Baca lebih lanjut tentang cara laman ini dibina dalam kajian kes ini.</span>
+        <span className="lang-en">Read more about how Ayunee built this site in this case study.</span>
+        <span className="lang-ms">Baca lebih lanjut tentang cara Ayunee membina laman ini dalam kajian kes ini.</span>
       </p>
       <CaseStudyCard
         url="https://www.mfrashad.com/projects/titiklab"
         image="https://www.mfrashad.com/case-studies/titiklab/thumb.webp"
-        titleEn="Setting up a Bajau music site its founder could keep building herself"
-        titleMs="Menyediakan laman muzik Bajau yang boleh terus dibangunkan sendiri oleh pengasasnya"
-        taglineEn="A bilingual learning site for Tagunggu', the Bajau kulintangan music of Semporna, Sabah. I scaffolded it at the first Build for Public meetup, then its founder built it out."
-        taglineMs="Laman pembelajaran dwibahasa untuk Tagunggu', muzik kulintangan Bajau di Semporna, Sabah. Saya membina rangka asasnya pada pertemuan pertama Build for Public, kemudian pengasasnya membangunkannya lagi."
+        titleEn="How founder Ayunee Mahammod built a home for Bajau kulintangan music"
+        titleMs="Bagaimana pengasas Ayunee Mahammod membina rumah untuk muzik kulintangan Bajau"
+        taglineEn="Ayunee Mahammod founded and built TitikLab, a bilingual learning site for Tagunggu', the Bajau kulintangan music of Semporna, Sabah, with Cikgu Rosley and Sulimbag Jawtee. Build for Public helped set up the first version."
+        taglineMs="Ayunee Mahammod mengasaskan dan membina TitikLab, laman pembelajaran dwibahasa untuk Tagunggu', muzik kulintangan Bajau di Semporna, Sabah, bersama Cikgu Rosley dan Sulimbag Jawtee. Build for Public membantu menyediakan versi pertama."
       className="mt-3"
       />
     </section>

@@ -151,8 +151,8 @@ export default function BuildForPublicPage() {
         ))}
       </ul>
       <p className={pClass}>
-        <span className="lang-en">TitikLab is built in public by Build for Public volunteers with Cikgu Rosley and Sulimbag Jawtee.</span>
-        <span className="lang-ms">TitikLab dibina secara terbuka oleh sukarelawan Build for Public bersama Cikgu Rosley dan Sulimbag Jawtee.</span>
+        <span className="lang-en">TitikLab was founded and built by Ayunee Mahammod with Cikgu Rosley and Sulimbag Jawtee, supported by Build for Public volunteers.</span>
+        <span className="lang-ms">TitikLab diasaskan dan dibina oleh Ayunee Mahammod bersama Cikgu Rosley dan Sulimbag Jawtee, dengan sokongan sukarelawan Build for Public.</span>
       </p>
 
       <h2 className={h2Class}><span className="lang-en">Founder</span><span className="lang-ms">Pengasas</span></h2>
