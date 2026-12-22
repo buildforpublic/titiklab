@@ -68,10 +68,10 @@ export default function RashadPage() {
 
       <p className="mt-6 text-[var(--color-ink-soft)]">
         <span className="lang-en">
-          TitikLab was founded and built by Ayunee Mahammod, with Cikgu Rosley and Sulimbag Jawtee. Rashad supported the technical setup through Build for Public, the volunteer community he founded.
+          TitikLab was founded and built by Ayunee Mahammod, with Cikgu Rosley and Sulimbag Jawtee. Rashad helped build the first draft of the site through Build for Public, the volunteer community he founded.
         </span>
         <span className="lang-ms">
-          TitikLab diasaskan dan dibina oleh Ayunee Mahammod, bersama Cikgu Rosley dan Sulimbag Jawtee. Rashad membantu persediaan teknikal melalui Build for Public, komuniti sukarelawan yang diasaskannya.
+          TitikLab diasaskan dan dibina oleh Ayunee Mahammod, bersama Cikgu Rosley dan Sulimbag Jawtee. Rashad membantu membina draf pertama laman ini melalui Build for Public, komuniti sukarelawan yang diasaskannya.
         </span>
       </p>
 
@@ -122,8 +122,8 @@ export default function RashadPage() {
         image="https://www.mfrashad.com/case-studies/titiklab/thumb.webp"
         titleEn="How founder Ayunee Mahammod built a home for Bajau kulintangan music"
         titleMs="Bagaimana pengasas Ayunee Mahammod membina rumah untuk muzik kulintangan Bajau"
-        taglineEn="Ayunee Mahammod founded and built TitikLab, a bilingual learning site for Tagunggu', the Bajau kulintangan music of Semporna, Sabah, with Cikgu Rosley and Sulimbag Jawtee. Rashad and Build for Public helped set up the first version."
-        taglineMs="Ayunee Mahammod mengasaskan dan membina TitikLab, laman pembelajaran dwibahasa untuk Tagunggu', muzik kulintangan Bajau di Semporna, Sabah, bersama Cikgu Rosley dan Sulimbag Jawtee. Rashad dan Build for Public membantu menyediakan versi pertama."
+        taglineEn="Ayunee Mahammod founded and built TitikLab, a bilingual learning site for Tagunggu', the Bajau kulintangan music of Semporna, Sabah, with Cikgu Rosley and Sulimbag Jawtee. Rashad and Build for Public helped build the first draft."
+        taglineMs="Ayunee Mahammod mengasaskan dan membina TitikLab, laman pembelajaran dwibahasa untuk Tagunggu', muzik kulintangan Bajau di Semporna, Sabah, bersama Cikgu Rosley dan Sulimbag Jawtee. Rashad dan Build for Public membantu membina draf pertama."
       className="mt-3"
       />
     </section>
