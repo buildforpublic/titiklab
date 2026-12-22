@@ -122,8 +122,8 @@ export default function RashadPage() {
         image="https://www.mfrashad.com/case-studies/titiklab/thumb.webp"
         titleEn="How founder Ayunee Mahammod built a home for Bajau kulintangan music"
         titleMs="Bagaimana pengasas Ayunee Mahammod membina rumah untuk muzik kulintangan Bajau"
-        taglineEn="Ayunee Mahammod founded and built TitikLab, a bilingual learning site for Tagunggu', the Bajau kulintangan music of Semporna, Sabah, with Cikgu Rosley and Sulimbag Jawtee. Build for Public helped set up the first version."
-        taglineMs="Ayunee Mahammod mengasaskan dan membina TitikLab, laman pembelajaran dwibahasa untuk Tagunggu', muzik kulintangan Bajau di Semporna, Sabah, bersama Cikgu Rosley dan Sulimbag Jawtee. Build for Public membantu menyediakan versi pertama."
+        taglineEn="Ayunee Mahammod founded and built TitikLab, a bilingual learning site for Tagunggu', the Bajau kulintangan music of Semporna, Sabah, with Cikgu Rosley and Sulimbag Jawtee. Rashad and Build for Public helped set up the first version."
+        taglineMs="Ayunee Mahammod mengasaskan dan membina TitikLab, laman pembelajaran dwibahasa untuk Tagunggu', muzik kulintangan Bajau di Semporna, Sabah, bersama Cikgu Rosley dan Sulimbag Jawtee. Rashad dan Build for Public membantu menyediakan versi pertama."
       className="mt-3"
       />
     </section>
